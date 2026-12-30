@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Muse Ultimate Skill — 53 instruction-only skills">
+  <title>Muse Ultimate Skill</title>
+  <defs>
+    <radialGradient id="vig" cx="42%" cy="46%" r="78%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#050505"/>
+      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#050505" stop-opacity="0"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <filter id="grainF" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch">
+        <animate attributeName="seed" values="3;11;7;17;5;13" dur="0.9s" repeatCount="indefinite"/>
+      </feTurbulence>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.55 0"/>
+    </filter>
+    <clipPath id="frame"><rect x="0" y="54" width="1280" height="532"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:-apple-system,'SF Pro Display',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(42px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes trackIn{from{opacity:0;letter-spacing:.14em;transform:translateY(30px)}to{opacity:1;letter-spacing:-.035em;transform:translateY(0)}}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    @keyframes barTop{from{transform:translateY(-54px)}to{transform:translateY(0)}}
+    @keyframes barBot{from{transform:translateY(54px)}to{transform:translateY(0)}}
+    @keyframes rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-46px)}}
+    @keyframes beamSweep{0%{transform:translateX(-520px) skewX(-14deg);opacity:0}18%{opacity:1}55%{opacity:1}80%,100%{transform:translateX(1500px) skewX(-14deg);opacity:0}}
+    @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-1680px)}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+    .barT{animation:barTop 1.15s cubic-bezier(.22,1,.36,1) both}
+    .barB{animation:barBot 1.15s cubic-bezier(.22,1,.36,1) both}
+    .ghost{animation:drift 16s ease-in-out infinite alternate}
+    .beam{animation:beamSweep 9s cubic-bezier(.65,0,.35,1) 1.4s infinite}
+    .kicker{animation:fadeIn 1s cubic-bezier(.22,1,.36,1) .55s both}
+    .t1{animation:trackIn 1.25s cubic-bezier(.22,1,.36,1) .4s both}
+    .t2{animation:rise 1.1s cubic-bezier(.22,1,.36,1) .62s both}
+    .credits{animation:fadeIn 1s cubic-bezier(.22,1,.36,1) 1s both}
+    .rule{transform-origin:98px 0;animation:rule 1.2s cubic-bezier(.22,1,.36,1) 1.05s both}
+    .marq{animation:marquee 30s linear infinite}
+    .marqWrap{animation:fadeIn 1.2s ease 1.3s both}
+    .dot{animation:pulse 3.2s ease-in-out infinite}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="1280" height="640" fill="#050505"/>
+  <g clip-path="url(#frame)">
+    <text class="sans ghost" x="800" y="520" font-size="600" font-weight="800" letter-spacing="-30" fill="#ffffff" opacity="0.045">M</text>
+    <text class="sans ghost" x="800" y="520" font-size="600" font-weight="800" letter-spacing="-30" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.05">M</text>
+    <rect class="beam" x="0" y="20" width="340" height="600" fill="url(#beam)"/>
+    <text class="mono kicker" x="100" y="168" font-size="13" letter-spacing="6" fill="#8e8e93">A COLLECTION OF SKILLS FOR</text>
+    <text class="sans t1" x="94" y="318" font-size="168" font-weight="800" fill="#ffffff">MUSE</text>
+    <text class="sans t2" x="98" y="404" font-size="74" font-weight="700" letter-spacing="-2.5" fill="#f5f5f7">ULTIMATE <tspan fill="none" stroke="#cccccc" stroke-width="1.4">SKILL</tspan></text>
+    <rect class="rule" x="98" y="436" width="118" height="2" fill="#2997ff"/>
+    <text class="mono credits" x="98" y="476" font-size="14" letter-spacing="4.5" fill="#a1a1a6">53 INSTRUCTION-ONLY SKILLS&#8195;&#183;&#8195;NO SCRIPTS&#8195;&#183;&#8195;NO PACKAGES</text>
+    <circle class="dot" cx="98" cy="502" r="4" fill="#2997ff"/>
+    <text class="mono credits" x="116" y="507" font-size="12.5" letter-spacing="3.5" fill="#6e6e73">READ THE SKILL. THEN DO THE WORK.</text>
+    <g class="marqWrap">
+      <line x1="0" y1="540" x2="1280" y2="540" stroke="#1d1d1f" stroke-width="1"/>
+      <g class="marq">
+        <text class="mono" x="0" y="570" font-size="14" letter-spacing="1" fill="#6e6e73" textLength="1680" lengthAdjust="spacingAndGlyphs">premium-ui-design &#183; premium-ui-libraries &#183; anti-slop &#183; raw-human-social-copy &#183; video-prompt-craft &#183; last30days-research &#183; github-pr-audit &#183; design-taste &#183; humanizer-writing &#183; skill-first-router &#183;&#160;</text>
+        <text class="mono" x="1680" y="570" font-size="14" letter-spacing="1" fill="#6e6e73" textLength="1680" lengthAdjust="spacingAndGlyphs">premium-ui-design &#183; premium-ui-libraries &#183; anti-slop &#183; raw-human-social-copy &#183; video-prompt-craft &#183; last30days-research &#183; github-pr-audit &#183; design-taste &#183; humanizer-writing &#183; skill-first-router &#183;&#160;</text>
+      </g>
+      <rect x="0" y="541" width="150" height="44" fill="url(#fadeL)"/>
+      <rect x="1130" y="541" width="150" height="44" fill="url(#fadeR)"/>
+    </g>
+    <rect x="0" y="54" width="1280" height="532" filter="url(#grainF)" opacity="0.05"/>
+    <rect x="0" y="54" width="1280" height="532" fill="url(#vig)"/>
+  </g>
+  <g class="barT">
+    <rect x="0" y="0" width="1280" height="54" fill="#000000"/>
+    <line x1="0" y1="54" x2="1280" y2="54" stroke="#2a2a2c" stroke-width="1"/>
+  </g>
+  <g class="barB">
+    <rect x="0" y="586" width="1280" height="54" fill="#000000"/>
+    <line x1="0" y1="586" x2="1280" y2="586" stroke="#2a2a2c" stroke-width="1"/>
+  </g>
+</svg>
