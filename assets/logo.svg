@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Muse Ultimate Skill">
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="#000000"/>
+  <rect x="8.5" y="8.5" width="495" height="495" rx="111.5" fill="none" stroke="#2a2a2c"/>
+  <path d="M128 368 V168 L256 288 L384 168 V368" fill="none" stroke="#ffffff" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="368" r="23" fill="#2997ff"/>
+</svg>

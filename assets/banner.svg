@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Muse Ultimate Skill">
+  <rect width="1280" height="640" fill="#000000"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif">
+    <g transform="translate(96,96) scale(0.25)">
+      <rect x="8" y="8" width="496" height="496" rx="112" fill="#000000"/>
+      <rect x="8.5" y="8.5" width="495" height="495" rx="111.5" fill="none" stroke="#2a2a2c" stroke-width="4"/>
+      <path d="M128 368 V168 L256 288 L384 168 V368" fill="none" stroke="#ffffff" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="256" cy="368" r="23" fill="#2997ff"/>
+    </g>
+    <text x="96" y="356" font-size="76" font-weight="600" letter-spacing="-2" fill="#ffffff">Muse Ultimate Skill</text>
+    <text x="98" y="416" font-size="32" font-weight="400" letter-spacing="-0.5" fill="#cccccc">53 instruction-only skills for Muse</text>
+    <rect x="98" y="472" width="64" height="4" rx="2" fill="#2997ff"/>
+    <text x="98" y="536" font-size="24" font-weight="400" fill="#8e8e93">Frontend · Writing · Video · Research · Study · Skill management</text>
+  </g>
+</svg>
