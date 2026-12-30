@@ -1,0 +1,8 @@
+name: "checked_idea_shortlists"
+title: "Checked Idea Shortlists"
+description: "Suggest app, product or media ideas inside the exact constraints the user names, checked against current competitors and trends before pitching. Use when the user asks what to build or watch and wants checked options instead of a generic list."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

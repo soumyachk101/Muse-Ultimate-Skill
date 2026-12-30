@@ -1,0 +1,11 @@
+name: "application_email_pitch"
+title: "Application Email Pitch"
+description: "Amend email management so a job or internship application email leads with the user's strongest credential for that role, uses their job search skill and real record, and is shown whole with the exact sending account and resume file before it goes out. Use for application, internship and cold outreach emails with a resume attached."
+category: "Work and knowledge"
+include_in_prompt: true
+amends:
+  skill: email_management
+  reviewed_revision: aba9e13b30f4de63ceebb1f51201535217ca76b9bd03475f507abe19a4123dc7
+skill_improvement:
+  managed: true
+  status: active

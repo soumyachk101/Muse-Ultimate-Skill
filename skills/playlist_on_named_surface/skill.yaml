@@ -1,0 +1,11 @@
+name: "playlist_on_named_surface"
+title: "Build a Playlist on the Named Surface"
+description: "Amend music discovery so a playlist is built in the browser and account the user named, from their source link first, to the count or duration they set, with no filler tracks. Use when building or expanding a playlist on a music service."
+category: "Media"
+include_in_prompt: true
+amends:
+  skill: music_discovery
+  reviewed_revision: f603ec52cd0b9d93b520daca4a0b1f8c63e3276bd2a9cc2d28eb161e4bc486f1
+skill_improvement:
+  managed: true
+  status: active

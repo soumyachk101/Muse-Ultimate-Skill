@@ -1,0 +1,11 @@
+name: "same_to_same_document_edits"
+title: "Same to Same Document Edits"
+description: "Amend documents so editing the user's own finished file changes only the named delta, keeping layout, headings, spacing, icons and every clickable link exactly as they were. Use for resume, portfolio and other document updates."
+category: "Work and knowledge"
+include_in_prompt: true
+amends:
+  skill: documents
+  reviewed_revision: 5ff5d4f4611653e73d6d93b46f993a0380c98199f7482515854f4568a38a3a99
+skill_improvement:
+  managed: true
+  status: active

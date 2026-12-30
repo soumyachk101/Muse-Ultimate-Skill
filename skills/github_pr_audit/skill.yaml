@@ -1,0 +1,8 @@
+name: "github_pr_audit"
+title: "GitHub Pull Requests and Proposals"
+description: "Audit open and merged pull requests with live counts, find a real bug in the code and open or fix its pull request upstream, and update trackers or profile pages without downgrading what is already there. Use for PR status checks, merge counts, new PRs, review requests, programme proposals and portfolio or profile README updates."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

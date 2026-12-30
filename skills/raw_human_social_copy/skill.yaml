@@ -1,0 +1,11 @@
+name: "raw_human_social_copy"
+title: "Raw Human Social Copy"
+description: "Amend social publishing so the first draft of any caption, post, comment, reply or group message is short, raw and human and passes every installed anti slop skill, standing scheduled posting and creator team work runs inside its current scope, a narrowed, stopped or reauthorised scope replaces the old one at once, profiles are edited on the surface the user named, and several accounts on one network stay in separate profiles."
+category: "Communication"
+include_in_prompt: true
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active

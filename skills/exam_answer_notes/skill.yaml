@@ -1,0 +1,8 @@
+name: "exam_answer_notes"
+title: "Exam Answer Notes"
+description: "Turn a syllabus, revision roadmap or source document into proper exam-ready answers with diagrams, worked examples and a pinned revision order, organised by subject. Use for study notes the user will revise from before an exam."
+category: "Learning and customization"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
