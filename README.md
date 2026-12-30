@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-cinematic.svg" alt="Muse Ultimate Skill" width="100%">
+  <img src="assets/banner-mascot.svg" alt="Muse Ultimate Skill" width="100%">
 </p>
 
 53 instruction-only skills for Muse. Frontend, writing, video, research, study, and skill management, each one a plain `SKILL.md` your Muse reads before doing the matching task.
